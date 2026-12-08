@@ -1,0 +1,16 @@
+# Lokal Supabase CLI uchun minimal sozlama (supabase start)
+project_id = "smart-oylik"
+
+[api]
+schemas = ["public", "graphql_public"]
+
+[auth]
+site_url = "http://localhost:5173"
+# Ochiq ro'yxatdan o'tish o'chirilgan: hisoblarni faqat admin yaratadi
+enable_signup = false
+
+[auth.email]
+enable_signup = false
+
+[functions.admin-users]
+verify_jwt = true
